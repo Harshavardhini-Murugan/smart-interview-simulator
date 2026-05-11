@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Interview Page</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Interview Question</h1>
+
+    <p>{{ question }}</p>
+
+    <form action="/submit" method="POST">
+
+        <textarea
+            name="answer"
+            rows="8"
+            cols="50"
+            placeholder="Type your answer here..."
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Submit Answer
+        </button>
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+   <h1>Interview Result</h1>
+
+<h2 style="color:#00adb5;">Your Score: {{ score }}/10</h2>
+
+<p>{{ feedback }}</p>
+
+<a href="/interview">
+    <button>Try Again</button>
+</a>
+
+<a href="/history">
+    <button>View History</button>
+</a>
+
+</body>
+</html>

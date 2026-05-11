@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Interview History</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1> Interview History</h1>
+
+    <!-- Summary Section -->
+    <div style="margin-bottom: 30px;">
+        <h2>Total Interviews: {{ total }}</h2>
+        <h2>Average Score: {{ avg }}/10</h2>
+    </div>
+
+    <!-- History List -->
+    {% if data|length == 0 %}
+        <p>No interviews taken yet. Start your first interview!</p>
+    {% else %}
+
+        {% for row in data %}
+            <div style="
+                background-color: #1e1e1e;
+                border: 1px solid #333;
+                padding: 20px;
+                margin: 20px auto;
+                width: 70%;
+                border-radius: 10px;
+                text-align: left;
+            ">
+
+                <h3 style="color:#00adb5;">Question</h3>
+                <p>{{ row[1] }}</p>
+
+                <h3 style="color:#00adb5;">Answer</h3>
+                <p>{{ row[2] }}</p>
+
+                <h3 style="color:#00adb5;">Score</h3>
+                <p><b>{{ row[3] }}/10</b></p>
+
+            </div>
+        {% endfor %}
+
+    {% endif %}
+
+    <br>
+
+    <!-- Navigation -->
+    <a href="/">
+        <button> Back Home</button>
+    </a>
+
+</body>
+</html>
