@@ -1,10 +1,10 @@
-# 🎯 Smart Interview Simulator
+#  Smart Interview Simulator
 
 A Python-based web application that helps users practice interview questions, evaluate answers, and track performance.
 
 ---
 
-## 🚀 Features
+##  Features
 
 - Random interview questions
 - Answer evaluation system (basic scoring logic)
@@ -15,7 +15,7 @@ A Python-based web application that helps users practice interview questions, ev
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python
 - Flask (Web Framework)
@@ -24,7 +24,7 @@ A Python-based web application that helps users practice interview questions, ev
 
 ---
 
-## 📸 Project Preview
+##  Project Preview
 
 (Add screenshots here after running project)
 
