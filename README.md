@@ -26,8 +26,6 @@ A Python-based web application that helps users practice interview questions, ev
 
 ##  Project Preview
 
-(Add screenshots here after running project)
-
 Example:
 - Home Page
 - Interview Page
