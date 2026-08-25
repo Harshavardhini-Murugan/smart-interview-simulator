@@ -34,8 +34,4 @@ Example:
 
 ---
 
-## How to Run This Project
 
-1. Install dependencies:
-```bash
-pip install flask
